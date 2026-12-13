@@ -1,6 +1,6 @@
 {
     "schema_version":  1,
-    "updated_at":  "2026-12-13",
+    "updated_at":  "2026-12-14",
     "apps":  {
                  "kdd":  {
                              "name":  "Kim Display Deck (KDD)",
@@ -17,19 +17,19 @@
                          },
                  "kade":  {
                               "name":  "KADE IDE",
-                              "version":  "0.1.15",
-                              "release_date":  "2026-12-13",
+                              "version":  "0.1.16",
+                              "release_date":  "2026-12-14",
                               "changelog":  [
+                                                "[FIX] Aggiornamento KADE IDE - 14/12/2026 00:52",
                                                 "[FIX] Aggiornamento KADE IDE - 13/12/2026 23:45",
                                                 "[FIX] Aggiornamento KADE IDE - 13/12/2026 20:41",
                                                 "[FIX] Aggiornamento KADE IDE - 13/12/2026 20:28",
                                                 "[FIX] Aggiornamento KADE IDE - 13/12/2026 20:09",
                                                 "[FIX] Aggiornamento KADE IDE - 13/12/2026 19:39",
-                                                "[FIX] Aggiornamento KADE IDE - 13/12/2026 18:44",
-                                                "[FIX] Aggiornamento KADE IDE - 13/12/2026 18:15"
+                                                "[FIX] Aggiornamento KADE IDE - 13/12/2026 18:44"
                                             ],
-                              "download_url":  "https://github.com/KimMil47/kdd-kade-releases/releases/download/kade-v0.1.15/KADE-Setup.exe",
-                              "sha256":  "c59611547c844a109fe95a0af1e4e6f4051bb2b022adea0eb57740dea4be080f"
+                              "download_url":  "https://github.com/KimMil47/kdd-kade-releases/releases/download/kade-v0.1.16/KADE-Setup.exe",
+                              "sha256":  "60201895569c90533711b6259fd932176a449016039612f6ec859dc775a565cc"
                           }
              }
 }
