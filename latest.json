@@ -17,19 +17,19 @@
                          },
                  "kade":  {
                               "name":  "KADE IDE",
-                              "version":  "0.1.5",
+                              "version":  "0.1.6",
                               "release_date":  "2026-12-13",
                               "changelog":  [
+                                                "[FIX] Aggiornamento KADE IDE - 13/12/2026 17:58",
                                                 "[FIX] Aggiornamento KADE IDE - 13/12/2026 17:50",
                                                 "[FIX] Aggiornamento KADE IDE - 13/12/2026 17:41",
                                                 "[FIX] Aggiornamento KADE IDE - 13/12/2026 16:26",
                                                 "[FIX] Aggiornamento KADE IDE - 13/12/2026 16:09",
                                                 "First-Time Setup UI per Strata Engine e dipendenze AI.",
-                                                "Sidecar AI nascosto con Console integrata.",
-                                                "Catalogo modelli Strata con ricerca live HF, benchmark reali, GPU consigliate e convertitore GGUF -\u003e Strata."
+                                                "Sidecar AI nascosto con Console integrata."
                                             ],
-                              "download_url":  "https://github.com/KimMil47/kdd-kade-releases/releases/download/kade-v0.1.5/KADE-Setup.exe",
-                              "sha256":  "239058cc9abe948ce7ba8d6184bb737a9b4f75c7be2ec72024ab7bc7bc11f54a"
+                              "download_url":  "https://github.com/KimMil47/kdd-kade-releases/releases/download/kade-v0.1.6/KADE-Setup.exe",
+                              "sha256":  "28dadb8bf619550cdcac3536471ca4f9d407f4461762e1459ce9927126e01dd4"
                           }
              }
 }
