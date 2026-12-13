@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "updated_at": "2026-12-13",
+  "apps": {
+    "kdd": {
+      "name": "Kim Display Deck (KDD)",
+      "version": "0.1.0",
+      "release_date": "2026-12-13",
+      "changelog": [
+        "Rinomina da VDD a KDD (Kim Display Deck) con nuova icona.",
+        "First-Time Setup UI per Strata, Node, Python e modelli LLM.",
+        "Sidecar nascosto con Console log integrata nell'IDE.",
+        "Statistiche avanzate con heatmap mensile stile Claude Code."
+      ],
+      "download_url": "https://github.com/KimMil47/kdd-kade-releases/releases/download/kdd-v0.1.0/KDD-Portable.zip",
+      "sha256": ""
+    },
+    "kade": {
+      "name": "KADE IDE",
+      "version": "0.1.0",
+      "release_date": "2026-12-13",
+      "changelog": [
+        "First-Time Setup UI per Strata Engine e dipendenze AI.",
+        "Sidecar AI nascosto con Console integrata.",
+        "Catalogo modelli Strata con ricerca live HF, benchmark reali, GPU consigliate e convertitore GGUF -> Strata.",
+        "Statistiche avanzate, costi Cloud API e profili parametri di avvio."
+      ],
+      "download_url": "https://github.com/KimMil47/kdd-kade-releases/releases/download/kade-v0.1.0/KADE-IDE-Portable.zip",
+      "sha256": ""
+    }
+  }
+}
