@@ -1,6 +1,6 @@
 {
     "schema_version":  1,
-    "updated_at":  "2026-12-14",
+    "updated_at":  "2026-12-15",
     "apps":  {
                  "kdd":  {
                              "name":  "Kim Display Deck (KDD)",
@@ -20,19 +20,19 @@
                          },
                  "kade":  {
                               "name":  "KADE IDE",
-                              "version":  "1.2.7",
-                              "release_date":  "2026-12-14",
+                              "version":  "1.2.8",
+                              "release_date":  "2026-12-15",
                               "changelog":  [
+                                                "[FIX] Aggiornamento KADE IDE - 14/12/2026 23:58",
                                                 "[FIX] Aggiornamento KADE IDE - 14/12/2026 23:28",
                                                 "[FIX] Aggiornamento KADE IDE - 14/12/2026 20:20",
                                                 "[FIX] Aggiornamento KADE IDE - 14/12/2026 19:56",
                                                 "[FIX] Aggiornamento KADE IDE - 14/12/2026 19:27",
                                                 "[FIX] Aggiornamento KADE IDE - 14/12/2026 17:00",
-                                                "[FIX] Aggiornamento KADE IDE - 14/12/2026 16:33",
-                                                "[FIX] Aggiornamento KADE IDE - 14/12/2026 16:17"
+                                                "[FIX] Aggiornamento KADE IDE - 14/12/2026 16:33"
                                             ],
-                              "download_url":  "https://github.com/KimMil47/kdd-kade-releases/releases/download/kade-v1.2.7/KADE-Setup.exe",
-                              "sha256":  "f49681413e9006e4008c1ed6e5e2908a20fc0240b4808611114c1840aa0bc6b3"
+                              "download_url":  "https://github.com/KimMil47/kdd-kade-releases/releases/download/kade-v1.2.8/KADE-Setup.exe",
+                              "sha256":  "ce63a953711093c112f7a61764e807fa03f388d1ca422b8653a6f19921a5ac2c"
                           }
              }
 }
