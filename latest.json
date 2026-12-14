@@ -4,17 +4,18 @@
     "apps":  {
                  "kdd":  {
                              "name":  "Kim Display Deck (KDD)",
-                             "version":  "0.1.1",
+                             "version":  "0.1.2",
                              "release_date":  "2026-12-14",
                              "changelog":  [
+                                               "[FIX] Aggiornamento Kim Display Deck (KDD) - 14/12/2026 16:20",
                                                "[FIX] Aggiornamento Kim Display Deck (KDD) - 14/12/2026 16:11",
                                                "Rinomina da VDD a KDD (Kim Display Deck) con nuova icona.",
                                                "First-Time Setup UI per Strata, Node, Python e modelli LLM.",
                                                "Sidecar nascosto con Console log integrata nell\u0027IDE.",
                                                "Statistiche avanzate con heatmap mensile stile Claude Code."
                                            ],
-                             "download_url":  "https://github.com/KimMil47/kdd-kade-releases/releases/download/kdd-v0.1.1/KDD-Setup.exe",
-                             "sha256":  "f67535606ec0acd3be852a43242eee9a6f05e0fb1775158e3234fba60878623c"
+                             "download_url":  "https://github.com/KimMil47/kdd-kade-releases/releases/download/kdd-v0.1.2/KDD-Setup.exe",
+                             "sha256":  "b4bcb29d36f04d3ba603959c81254a1772cb8aea1502b58eb608cb72a5835202"
                          },
                  "kade":  {
                               "name":  "KADE IDE",
