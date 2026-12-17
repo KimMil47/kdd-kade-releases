@@ -1,6 +1,6 @@
 {
     "schema_version":  1,
-    "updated_at":  "2026-12-17",
+    "updated_at":  "2026-12-18",
     "apps":  {
                  "kdd":  {
                              "name":  "Kim Display Deck (KDD)",
@@ -20,19 +20,19 @@
                          },
                  "kade":  {
                               "name":  "KADE IDE",
-                              "version":  "1.5.32",
-                              "release_date":  "2026-12-17",
+                              "version":  "1.6.0",
+                              "release_date":  "2026-12-18",
                               "changelog":  [
+                                                "[FEATURE] Aggiornamento KADE IDE - 18/12/2026 00:43",
                                                 "[FIX] Aggiornamento KADE IDE - 17/12/2026 19:59",
                                                 "[FIX] Aggiornamento KADE IDE - 17/12/2026 19:35",
                                                 "[FIX] Aggiornamento KADE IDE - 17/12/2026 19:14",
                                                 "[FIX] Aggiornamento KADE IDE - 17/12/2026 12:53",
                                                 "[FIX] Aggiornamento KADE IDE - 17/12/2026 12:24",
-                                                "[FIX] Aggiornamento KADE IDE - 17/12/2026 12:02",
-                                                "[FIX] Aggiornamento KADE IDE - 17/12/2026 11:49"
+                                                "[FIX] Aggiornamento KADE IDE - 17/12/2026 12:02"
                                             ],
-                              "download_url":  "https://github.com/KimMil47/kdd-kade-releases/releases/download/kade-v1.5.32/KADE-Setup.exe",
-                              "sha256":  "74a209ffc341eb95294d3d780bbe13dadcb317e9c47c7bdf12e699a4aa5ccd9a"
+                              "download_url":  "https://github.com/KimMil47/kdd-kade-releases/releases/download/kade-v1.6.0/KADE-Setup.exe",
+                              "sha256":  "2bc76afefe57e3e227e7b04d5f86e21918968c92d54c0b20369f96ae636e2007"
                           }
              }
 }
