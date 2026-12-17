@@ -1,6 +1,6 @@
 {
     "schema_version":  1,
-    "updated_at":  "2026-12-16",
+    "updated_at":  "2026-12-17",
     "apps":  {
                  "kdd":  {
                              "name":  "Kim Display Deck (KDD)",
@@ -20,19 +20,19 @@
                          },
                  "kade":  {
                               "name":  "KADE IDE",
-                              "version":  "1.5.7",
-                              "release_date":  "2026-12-16",
+                              "version":  "1.5.8",
+                              "release_date":  "2026-12-17",
                               "changelog":  [
+                                                "[FIX] Aggiornamento KADE IDE - 17/12/2026 01:59",
                                                 "[FIX] Aggiornamento KADE IDE - 16/12/2026 18:07",
                                                 "[FIX] Aggiornamento KADE IDE - 16/12/2026 18:00",
                                                 "[FIX] Aggiornamento KADE IDE - 16/12/2026 17:50",
                                                 "[FIX] Aggiornamento KADE IDE - 16/12/2026 16:55",
                                                 "[FIX] Aggiornamento KADE IDE - 16/12/2026 16:35",
-                                                "[FIX] Aggiornamento KADE IDE - 16/12/2026 16:26",
-                                                "[FIX] Aggiornamento KADE IDE - 16/12/2026 15:17"
+                                                "[FIX] Aggiornamento KADE IDE - 16/12/2026 16:26"
                                             ],
-                              "download_url":  "https://github.com/KimMil47/kdd-kade-releases/releases/download/kade-v1.5.7/KADE-Setup.exe",
-                              "sha256":  "0dead77ad6037f78e0ef6279cdf82f6404f00bbfaea3b03767a162fd6396e431"
+                              "download_url":  "https://github.com/KimMil47/kdd-kade-releases/releases/download/kade-v1.5.8/KADE-Setup.exe",
+                              "sha256":  "003975be29f2d347d528062aff5be3c499a84262e03c52f64d018b9e41693d61"
                           }
              }
 }
