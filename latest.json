@@ -20,19 +20,19 @@
                          },
                  "kade":  {
                               "name":  "KADE IDE",
-                              "version":  "1.6.1",
+                              "version":  "1.6.2",
                               "release_date":  "2026-12-18",
                               "changelog":  [
+                                                "[FIX] Aggiornamento KADE IDE - 18/12/2026 03:49",
                                                 "[FIX] Aggiornamento KADE IDE - 18/12/2026 01:54",
                                                 "[FEATURE] Aggiornamento KADE IDE - 18/12/2026 00:43",
                                                 "[FIX] Aggiornamento KADE IDE - 17/12/2026 19:59",
                                                 "[FIX] Aggiornamento KADE IDE - 17/12/2026 19:35",
                                                 "[FIX] Aggiornamento KADE IDE - 17/12/2026 19:14",
-                                                "[FIX] Aggiornamento KADE IDE - 17/12/2026 12:53",
-                                                "[FIX] Aggiornamento KADE IDE - 17/12/2026 12:24"
+                                                "[FIX] Aggiornamento KADE IDE - 17/12/2026 12:53"
                                             ],
-                              "download_url":  "https://github.com/KimMil47/kdd-kade-releases/releases/download/kade-v1.6.1/KADE-Setup.exe",
-                              "sha256":  "e6e52b92efbd4981d3eb8eaee3f2fb120d5eb8c2bb02f099921f0f1446bc194a"
+                              "download_url":  "https://github.com/KimMil47/kdd-kade-releases/releases/download/kade-v1.6.2/KADE-Setup.exe",
+                              "sha256":  "27acb4e67a3d0228707a8535f2e66038f2133202c00f41941e03c3230d8b9784"
                           }
              }
 }
