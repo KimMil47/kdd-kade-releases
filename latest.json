@@ -20,19 +20,19 @@
                          },
                  "kade":  {
                               "name":  "KADE IDE",
-                              "version":  "1.7.1",
+                              "version":  "2.0.0",
                               "release_date":  "2026-12-19",
                               "changelog":  [
+                                                "[MAJOR] Update KADE IDE - 19/12/2026 02:58",
                                                 "[FIX] Update KADE IDE - 19/12/2026 02:20",
                                                 "[FEATURE] Update KADE IDE - 19/12/2026 01:54",
                                                 "[FIX] Aggiornamento KADE IDE - 19/12/2026 01:08",
                                                 "[FIX] Aggiornamento KADE IDE - 18/12/2026 23:29",
                                                 "[FIX] Aggiornamento KADE IDE - 18/12/2026 22:23",
-                                                "[FIX] Aggiornamento KADE IDE - 18/12/2026 21:54",
-                                                "[FIX] Aggiornamento KADE IDE - 18/12/2026 21:30"
+                                                "[FIX] Aggiornamento KADE IDE - 18/12/2026 21:54"
                                             ],
-                              "download_url":  "https://github.com/KimMil47/kdd-kade-releases/releases/download/kade-v1.7.1/KADE-Setup.exe",
-                              "sha256":  "ddaa5a9be9d24d0b9f3999e1d66f1b1f6555b738a0387d18753c1a7967523322"
+                              "download_url":  "https://github.com/KimMil47/kdd-kade-releases/releases/download/kade-v2.0.0/KADE-Setup.exe",
+                              "sha256":  "b8bc6ca371ee649eb0e908f248fa3605314db7ec5beb9a316a521577181ef046"
                           },
                  "kade-mobile":  {
                                      "name":  "KADE Mobile (Android)",
