@@ -36,15 +36,16 @@
                           },
                  "kade-mobile":  {
                                      "name":  "KADE Mobile (Android)",
-                                     "version":  "1.0.5",
+                                     "version":  "1.0.6",
                                      "release_date":  "2026-12-19",
                                      "changelog":  [
+                                                       "[FIX] Update KADE Mobile (Android) - 19/12/2026 03:12",
                                                        "[FIX] Update KADE Mobile (Android) - 19/12/2026 02:58",
                                                        "[FIX] Update KADE Mobile (Android) - 19/12/2026 02:19",
                                                        "[FIX] Update KADE Mobile (Android) - 19/12/2026 01:54"
                                                    ],
-                                     "download_url":  "https://github.com/KimMil47/kdd-kade-releases/releases/download/kade-mobile-v1.0.5/KADE-Mobile.apk",
-                                     "sha256":  "e16aa6840d89288486ee976d21ac4b65436d5ecbb5b6020b1fd7e71b8790a2af"
+                                     "download_url":  "https://github.com/KimMil47/kdd-kade-releases/releases/download/kade-mobile-v1.0.6/KADE-Mobile.apk",
+                                     "sha256":  "30f8fa6d163b9db4c28969c86ac55efc267099d746e69b5bfbfd517de4e9f97f"
                                  }
              }
 }
