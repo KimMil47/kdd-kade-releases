@@ -36,19 +36,19 @@
                           },
                  "kade-mobile":  {
                                      "name":  "KADE Mobile (Android)",
-                                     "version":  "1.1.0",
+                                     "version":  "1.2.0",
                                      "release_date":  "2026-12-21",
                                      "changelog":  [
+                                                       "[FEATURE] Update KADE Mobile (Android) - 21/12/2026 17:13",
                                                        "[FEATURE] Update KADE Mobile (Android) - 21/12/2026 16:15",
                                                        "[FIX] Update KADE Mobile (Android) - 19/12/2026 03:58",
                                                        "[FIX] Update KADE Mobile (Android) - 19/12/2026 03:50",
                                                        "[FIX] Update KADE Mobile (Android) - 19/12/2026 03:12",
                                                        "[FIX] Update KADE Mobile (Android) - 19/12/2026 02:58",
-                                                       "[FIX] Update KADE Mobile (Android) - 19/12/2026 02:19",
-                                                       "[FIX] Update KADE Mobile (Android) - 19/12/2026 01:54"
+                                                       "[FIX] Update KADE Mobile (Android) - 19/12/2026 02:19"
                                                    ],
-                                     "download_url":  "https://github.com/KimMil47/kdd-kade-releases/releases/download/kade-mobile-v1.1.0/KADE-Mobile.apk",
-                                     "sha256":  "ea2c798a9798ee0ca3ef017c260567dace21181ae9ff44c7252ff5b3161e3aa6"
+                                     "download_url":  "https://github.com/KimMil47/kdd-kade-releases/releases/download/kade-mobile-v1.2.0/KADE-Mobile.apk",
+                                     "sha256":  "92732882e8b520d646cb645725c1f402138d90b2b81f4098d671f99a482b6ed7"
                                  }
              }
 }
