@@ -1,6 +1,6 @@
 {
     "schema_version":  1,
-    "updated_at":  "2026-12-27",
+    "updated_at":  "2026-12-29",
     "apps":  {
                  "kdd":  {
                              "name":  "Kim Display Deck (KDD)",
@@ -20,19 +20,19 @@
                          },
                  "kade":  {
                               "name":  "KADE IDE",
-                              "version":  "2.8.12",
-                              "release_date":  "2026-12-27",
+                              "version":  "2.8.13",
+                              "release_date":  "2026-12-29",
                               "changelog":  [
+                                                "[FIX] Update KADE IDE - 29/12/2026 03:23",
                                                 "[FIX] Update KADE IDE - 27/12/2026 19:12",
                                                 "[FIX] Update KADE IDE - 27/12/2026 00:35",
                                                 "[FIX] Update KADE IDE - 25/12/2026 17:15",
                                                 "[FIX] Update KADE IDE - 24/12/2026 20:18",
                                                 "[FIX] Update KADE IDE - 24/12/2026 19:43",
-                                                "[FIX] Update KADE IDE - 23/12/2026 21:57",
-                                                "[FIX] Update KADE IDE - 23/12/2026 13:03"
+                                                "[FIX] Update KADE IDE - 23/12/2026 21:57"
                                             ],
-                              "download_url":  "https://github.com/KimMil47/kdd-kade-releases/releases/download/kade-v2.8.12/KADE-Setup.exe",
-                              "sha256":  "b9ff6e2d522d1ce94124cb893306e4efca3c238f242cfc5b55112e6f5188142c"
+                              "download_url":  "https://github.com/KimMil47/kdd-kade-releases/releases/download/kade-v2.8.13/KADE-Setup.exe",
+                              "sha256":  "728384d81b9b922f03e253f000ef05e04a44cdf8133149f10153ff391f96a9c9"
                           },
                  "kade-mobile":  {
                                      "name":  "KADE Mobile (Android)",
