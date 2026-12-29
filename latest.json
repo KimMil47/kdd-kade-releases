@@ -20,19 +20,19 @@
                          },
                  "kade":  {
                               "name":  "KADE IDE",
-                              "version":  "2.8.14",
+                              "version":  "2.8.15",
                               "release_date":  "2026-12-29",
                               "changelog":  [
+                                                "[FIX] Install any Strata model you find (abliterated, uncensored, heretic), filters by variant, model and quantization with the recommended one for this PC",
                                                 "[FIX] Update KADE IDE - 29/12/2026 17:14",
                                                 "[FIX] Update KADE IDE - 29/12/2026 03:23",
                                                 "[FIX] Update KADE IDE - 27/12/2026 19:12",
                                                 "[FIX] Update KADE IDE - 27/12/2026 00:35",
                                                 "[FIX] Update KADE IDE - 25/12/2026 17:15",
-                                                "[FIX] Update KADE IDE - 24/12/2026 20:18",
-                                                "[FIX] Update KADE IDE - 24/12/2026 19:43"
+                                                "[FIX] Update KADE IDE - 24/12/2026 20:18"
                                             ],
-                              "download_url":  "https://github.com/KimMil47/kdd-kade-releases/releases/download/kade-v2.8.14/KADE-Setup.exe",
-                              "sha256":  "1fb9797d2606f365b6d00bc81a673d39a33323ea4d8b989b6bdf4cc4d9473c3a"
+                              "download_url":  "https://github.com/KimMil47/kdd-kade-releases/releases/download/kade-v2.8.15/KADE-Setup.exe",
+                              "sha256":  "e3f6e95e4a1acbc7ae8104480547e8a2f911c01ec6571a3bc5541b86f3e44b22"
                           },
                  "kade-mobile":  {
                                      "name":  "KADE Mobile (Android)",
