@@ -1,6 +1,6 @@
 {
     "schema_version":  1,
-    "updated_at":  "2026-12-29",
+    "updated_at":  "2026-12-30",
     "apps":  {
                  "kdd":  {
                              "name":  "Kim Display Deck (KDD)",
@@ -20,19 +20,19 @@
                          },
                  "kade":  {
                               "name":  "KADE IDE",
-                              "version":  "2.8.16",
-                              "release_date":  "2026-12-29",
+                              "version":  "2.9.0",
+                              "release_date":  "2026-12-30",
                               "changelog":  [
+                                                "[FEATURE] Update KADE IDE - 30/12/2026 17:21",
                                                 "[FIX] Update KADE IDE - 29/12/2026 22:50",
                                                 "[FIX] Install any Strata model you find (abliterated, uncensored, heretic), filters by variant, model and quantization with the recommended one for this PC",
                                                 "[FIX] Update KADE IDE - 29/12/2026 17:14",
                                                 "[FIX] Update KADE IDE - 29/12/2026 03:23",
                                                 "[FIX] Update KADE IDE - 27/12/2026 19:12",
-                                                "[FIX] Update KADE IDE - 27/12/2026 00:35",
-                                                "[FIX] Update KADE IDE - 25/12/2026 17:15"
+                                                "[FIX] Update KADE IDE - 27/12/2026 00:35"
                                             ],
-                              "download_url":  "https://github.com/KimMil47/kdd-kade-releases/releases/download/kade-v2.8.16/KADE-Setup.exe",
-                              "sha256":  "6d25fe55066d5c053ae963132ef25752f7c58507a61de9a97e3fb0967ed8bbd2"
+                              "download_url":  "https://github.com/KimMil47/kdd-kade-releases/releases/download/kade-v2.9.0/KADE-Setup.exe",
+                              "sha256":  "7b7f415163199f21508b37e20d2540d7c9256a0d875bb53c1d8d2c42ce8e2470"
                           },
                  "kade-mobile":  {
                                      "name":  "KADE Mobile (Android)",
